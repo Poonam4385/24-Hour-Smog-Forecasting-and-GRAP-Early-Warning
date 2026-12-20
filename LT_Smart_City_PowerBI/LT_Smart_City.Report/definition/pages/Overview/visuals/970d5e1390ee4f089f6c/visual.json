@@ -1,0 +1,60 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "970d5e1390ee4f089f6c",
+  "position": {
+    "x": 388,
+    "y": 12,
+    "z": 3,
+    "height": 110,
+    "width": 175,
+    "tabOrder": 3
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Threshold"
+                    }
+                  },
+                  "Property": "Probability"
+                }
+              },
+              "queryRef": "Threshold.Probability",
+              "nativeQueryRef": "Probability",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Probability'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

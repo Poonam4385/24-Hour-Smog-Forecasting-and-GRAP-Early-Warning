@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "d384a82008ae42d08c74",
+  "position": {
+    "x": 488,
+    "y": 130,
+    "z": 11,
+    "height": 105,
+    "width": 228,
+    "tabOrder": 11
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CityDaily"
+                    }
+                  },
+                  "Property": "Predicted severe hotspots"
+                }
+              },
+              "queryRef": "CityDaily.Predicted severe hotspots",
+              "nativeQueryRef": "Predicted severe hotspots"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

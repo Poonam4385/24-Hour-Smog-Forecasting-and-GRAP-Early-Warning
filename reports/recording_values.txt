@@ -1,0 +1,21 @@
+ period  horizon   group    model     n      rmse       mae       r2    skill   rmse_lo   rmse_hi    mae_lo    mae_hi  threshold  precision   recall       f1   pr_auc
+holdout        6 overall    naive 65392 81.319964 48.865219 0.371941 0.000000 70.558687 94.413904 44.269012 55.113591        NaN        NaN      NaN      NaN      NaN
+holdout        6 overall    ridge 65392 66.771327 42.653137 0.576566 0.178906 59.248944 75.669224 39.242832 46.906302        NaN        NaN      NaN      NaN      NaN
+holdout        6 overall lightgbm 65392 62.700679 37.386575 0.626621 0.228963 55.489871 71.010208 34.111545 41.268632        NaN        NaN      NaN      NaN      NaN
+holdout        6 overall       vp 68575       NaN       NaN      NaN      NaN       NaN       NaN       NaN       NaN   0.871238   0.985328 0.924273 0.953824 0.995436
+holdout        6 overall      sev 68575       NaN       NaN      NaN      NaN       NaN       NaN       NaN       NaN   0.714723   0.887036 0.942010 0.913697 0.976396
+holdout       12 overall    naive 65295 81.377406 48.917240 0.371187 0.000000 70.571396 94.514308 44.290712 55.266079        NaN        NaN      NaN      NaN      NaN
+holdout       12 overall    ridge 65295 70.869096 45.264351 0.523100 0.129131 62.105793 81.196094 41.312637 50.021429        NaN        NaN      NaN      NaN      NaN
+holdout       12 overall lightgbm 65295 68.174702 41.236774 0.558673 0.162240 59.278453 78.616314 37.476139 45.955089        NaN        NaN      NaN      NaN      NaN
+holdout       12 overall       vp 68467       NaN       NaN      NaN      NaN       NaN       NaN       NaN       NaN   0.649753   0.927662 0.925471 0.926565 0.983521
+holdout       12 overall      sev 68467       NaN       NaN      NaN      NaN       NaN       NaN       NaN       NaN   0.453423   0.692435 0.929172 0.793523 0.908610
+holdout       24 overall    naive 65092 81.497589 49.025410 0.369689 0.000000 71.219862 93.120620 44.396301 54.580335        NaN        NaN      NaN      NaN      NaN
+holdout       24 overall    ridge 65092 75.240724 49.172058 0.462756 0.076774 66.759480 84.122491 45.116918 53.916964        NaN        NaN      NaN      NaN      NaN
+holdout       24 overall lightgbm 65092 71.287410 44.274819 0.517729 0.125282 62.260605 81.647746 40.536192 48.467802        NaN        NaN      NaN      NaN      NaN
+holdout       24 overall       vp 68148       NaN       NaN      NaN      NaN       NaN       NaN       NaN       NaN   0.337247   0.719073 0.967062 0.824831 0.935466
+holdout       24 overall      sev 68148       NaN       NaN      NaN      NaN       NaN       NaN       NaN       NaN   0.134230   0.356540 0.955217 0.519262 0.669716
+
+ horizon  episodes  forecast_available  warned  reliability
+       6       194                 194       5     0.025773
+      12       194                 194      28     0.144330
+      24       194                 194     105     0.541237

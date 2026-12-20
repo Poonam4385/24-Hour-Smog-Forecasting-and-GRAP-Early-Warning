@@ -1,0 +1,18 @@
+# Updated submission checklist
+- D1: Python package and real-data run included; optimized memory benchmark pending.
+- D2: Six actual tests pass; pytest log included; broader per-transformer and QC coverage pending.
+- D3: Warehouse automation prepared; execution blocked in preparation environment.
+- D4: Actual Python vs source AQI comparison included; PostgreSQL parity pending.
+- D5: Advanced SQL and evidence export automation prepared; execution pending.
+- D6: F1–F14 included with figure guide; exact visual specifications may differ.
+- D7: 12 fitted model binaries and reproducible feature store generation; store not bundled.
+- D8: Actual model metrics; additional 720 day-block CI rows plus 120 average-precision CI rows; separate Severe lead-time and CIs.
+- D9: TreeSHAP feature and aggregate family evidence, sampled case narratives; full per-prediction family shares and DB publication pending.
+- D10: HTML dashboard and PDF snapshot, BI-ready import CSVs; native Power BI and SQL consistency pending.
+- D11: Stress and dust/smog proxy analyses included.
+- D12: Actual model card included.
+- D13: Eight-page technical report plus supplemental FINAL_REVIEW.md included.
+- D14: Recorded video included; 7:51 vs requested 10 minutes; external portal URL pending.
+- Optuna: Actual validation-only studies included; final released models unchanged.
+- Cohort: Seven eligible original cities, no eligible same-region substitutes for West/East. Never claim 10.
+- GitHub: account-specific publication pending; no manufactured historical commits.

@@ -1,0 +1,88 @@
+11.4 Option A: Power BI
+Model
+Get data > PostgreSQL database (Import mode). Load analytics.mv_city_daily, mv_forecast_daily, mv_sensor_health, mv_hourly_aqi (cohort cities only, to keep the file light), env.daily_aqi_summaries, env.monitoring_stations, env.cities and ref.grap_stages.
+Create a disconnected date table: Report Date = CALENDAR(DATE(2015,1,1), DATE(2020,7,1)).
+Relate env.cities (1) to mv_city_daily, mv_forecast_daily (via city_id) and env.monitoring_stations (*). Relate env.monitoring_stations (1) to mv_hourly_aqi, mv_sensor_health, daily_aqi_summaries (*).
+Create a disconnected table GRAP Basis with two rows: "Observed today" and "Forecast tomorrow".
+What-if parameters (Modeling > New parameter > Numeric range): GRAP I From (101-300, default 201), GRAP II From (201-400, default 301), GRAP III From (301-450, default 401), GRAP IV From (401-500, default 451), all step 1; Severe Alert Prob (0.05-0.95, step 0.05).
+Set env.cities[latitude] and [longitude] data categories to Latitude / Longitude.
+DAX measures
+DAX
+Report Day = SELECTEDVALUE ( 'Report Date'[Date], DATE ( 2019, 11, 3 ) )
+ 
+City AQI =
+VAR d = [Report Day]
+RETURN CALCULATE ( AVERAGE ( mv_city_daily[city_aqi] ), mv_city_daily[summary_date] = d )
+ 
+Predicted City AQI (PM2.5-based) =
+VAR d = [Report Day] + 1
+RETURN CALCULATE ( AVERAGE ( mv_forecast_daily[pred_aqi_pm25] ), mv_forecast_daily[target_date] = d )
+ 
+AQI Category =
+VAR a = [City AQI]
+RETURN SWITCH ( TRUE (), ISBLANK ( a ), "No data", a <= 50, "Good", a <= 100, "Satisfactory",
+                a <= 200, "Moderate", a <= 300, "Poor", a <= 400, "Very Poor", "Severe" )
+ 
+AQI Colour =
+VAR a = [City AQI]
+RETURN SWITCH ( TRUE (), ISBLANK ( a ), "#BFBFBF", a <= 50, "#00B050", a <= 100, "#92D050",
+                a <= 200, "#FFFF00", a <= 300, "#FF9900", a <= 400, "#FF0000", "#C00000" )
+ 
+Stations Reporting =
+VAR d = [Report Day]
+RETURN CALCULATE ( SUM ( mv_city_daily[stations_reporting] ), mv_city_daily[summary_date] = d )
+ 
+Stations Breaching NAAQS =
+VAR d = [Report Day]
+RETURN CALCULATE ( SUM ( mv_city_daily[stations_breaching_naaqs] ), mv_city_daily[summary_date] = d ) + 0
+ 
+NAAQS Breach Share = DIVIDE ( [Stations Breaching NAAQS], [Stations Reporting] )
+ 
+Predicted Severe Hotspots (24h) =
+VAR d = [Report Day] + 1
+VAR t = [Severe Alert Prob Value]
+RETURN CALCULATE ( DISTINCTCOUNT ( mv_forecast_daily[station_id] ),
+                   mv_forecast_daily[target_date] = d,
+                   mv_forecast_daily[max_p_severe] >= t ) + 0
+ 
+Sensor Health Rate =
+VAR m = DATE ( YEAR ( [Report Day] ), MONTH ( [Report Day] ), 1 )
+RETURN CALCULATE ( DIVIDE ( SUM ( mv_sensor_health[reported_hours] ),
+                            SUM ( mv_sensor_health[expected_hours] ) ),
+                   mv_sensor_health[month] = m )
+ 
+Sensor Dropout Rate = 1 - [Sensor Health Rate]
+ 
+Station-Days by Prominent Pollutant =
+VAR d = [Report Day]
+RETURN CALCULATE ( COUNTROWS ( daily_aqi_summaries ),
+                   daily_aqi_summaries[summary_date] > d - 7,
+                   daily_aqi_summaries[summary_date] <= d,
+                   NOT ISBLANK ( daily_aqi_summaries[prominent_pollutant] ) )
+ 
+GRAP Basis AQI =
+IF ( SELECTEDVALUE ( 'GRAP Basis'[Basis], "Observed today" ) = "Forecast tomorrow",
+     [Predicted City AQI (PM2.5-based)], [City AQI] )
+ 
+GRAP Stage =
+VAR a = [GRAP Basis AQI]
+RETURN SWITCH ( TRUE (), ISBLANK ( a ), "No data",
+                a >= [GRAP IV From Value], "Stage IV",
+                a >= [GRAP III From Value], "Stage III",
+                a >= [GRAP II From Value], "Stage II",
+                a >= [GRAP I From Value], "Stage I",
+                "No GRAP stage" )
+ 
+GRAP Actions =
+LOOKUPVALUE ( grap_stages[actions], grap_stages[stage], [GRAP Stage], "No action required" )
+ 
+Cities at Stage III or Above =
+COUNTROWS ( FILTER ( VALUES ( cities[city_name] ), [GRAP Stage] IN { "Stage III", "Stage IV" } ) )
+
+Build steps
+Map View: Azure Maps (or Map) visual with cities[latitude], cities[longitude], size = Stations Breaching NAAQS, colour via fx = AQI Colour; tooltip with City AQI, AQI Category, Predicted City AQI, GRAP Stage. Add a second layer or a separate bubble map sized by Predicted Severe Hotspots (24h).
+KPI row: cards for City AQI (with AQI Category), Stations Breaching NAAQS / Stations Reporting, Predicted Severe Hotspots, Sensor Health Rate and Dropout Rate, GRAP Stage.
+Dominant Pollutant: bar chart of Station-Days by Prominent Pollutant by prominent_pollutant.
+GRAP Simulator panel: slicers for the four thresholds and GRAP Basis; table of cities with City AQI, Predicted City AQI, GRAP Stage, GRAP Actions; card for Cities at Stage III or Above.
+Station Drill-Down page (drill-through on station_id): line chart of hourly PM2.5 from mv_hourly_aqi for the 7 days before the Report Date with a constant line at 60 (NAAQS); forecast series from env.aqi_forecasts (24 h horizon) if loaded; sub-index cards; SHAP family bar from the forecast row; sensor health cards.
+Test: set the Report Date to 3 Nov 2019, check Delhi values against mv_city_daily in SQL, then lower GRAP III From to 351 and confirm more cities move to Stage III.

@@ -1,0 +1,7 @@
+table,expected,observed,match
+staging.station_hour_raw,2589083,2589083,True
+staging.station_day_raw,108035,108035,True
+staging.city_day_raw,29531,29531,True
+staging.stations_raw,230,230,True
+env.hourly_pollutant_telemetry,2589083,2589083,True
+env.aqi_forecasts,211393,211393,True

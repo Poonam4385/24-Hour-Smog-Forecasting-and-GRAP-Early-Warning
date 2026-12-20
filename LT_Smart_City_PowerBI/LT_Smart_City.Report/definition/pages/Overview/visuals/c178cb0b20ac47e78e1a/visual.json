@@ -1,0 +1,77 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "c178cb0b20ac47e78e1a",
+  "position": {
+    "x": 12,
+    "y": 245,
+    "z": 15,
+    "height": 298,
+    "width": 690,
+    "tabOrder": 15
+  },
+  "visual": {
+    "visualType": "barChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CityDaily"
+                    }
+                  },
+                  "Property": "City"
+                }
+              },
+              "queryRef": "CityDaily.City",
+              "nativeQueryRef": "City"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CityDaily"
+                    }
+                  },
+                  "Property": "Observed city AQI"
+                }
+              },
+              "queryRef": "CityDaily.Observed city AQI",
+              "nativeQueryRef": "Observed city AQI"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Observed AQI by city'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

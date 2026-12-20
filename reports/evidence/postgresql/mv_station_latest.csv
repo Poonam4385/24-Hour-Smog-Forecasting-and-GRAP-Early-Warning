@@ -1,0 +1,21 @@
+station_id,station_name,city_name,latest_hour,aqi,prominent_pollutant
+AP001,"Secretariat, Amaravati - APPCB",Amaravati,2020-07-01 00:00:00,59,O3
+AP005,"GVM Corporation, Visakhapatnam - APPCB",Visakhapatnam,2020-07-01 00:00:00,50,PM10
+AS001,"Railway Colony, Guwahati - APCB",Guwahati,2020-07-01 00:00:00,35,CO
+BR005,"DRM Office Danapur, Patna - BSPCB",Patna,2020-07-01 00:00:00,71,PM10
+BR006,"Govt. High School Shikarpur, Patna - BSPCB",Patna,2020-07-01 00:00:00,100,PM10
+BR007,"IGSC Planetarium Complex, Patna - BSPCB",Patna,2020-07-01 00:00:00,105,CO
+BR008,"Muradpur, Patna - BSPCB",Patna,2020-07-01 00:00:00,74,PM10
+BR009,"Rajbansi Nagar, Patna - BSPCB",Patna,2020-07-01 00:00:00,52,CO
+BR010,"Samanpura, Patna - BSPCB",Patna,2020-07-01 00:00:00,46,PM10
+CH001,"Sector-25, Chandigarh - CPCC",Chandigarh,2020-07-01 00:00:00,53,O3
+DL001,"Alipur, Delhi - DPCC",Delhi,2020-07-01 00:00:00,108,PM10
+DL002,"Anand Vihar, Delhi - DPCC",Delhi,2020-07-01 00:00:00,124,O3
+DL003,"Ashok Vihar, Delhi - DPCC",Delhi,2020-07-01 00:00:00,99,PM10
+DL004,"Aya Nagar, Delhi - IMD",Delhi,2020-07-01 00:00:00,90,PM10
+DL005,"Bawana, Delhi - DPCC",Delhi,2020-07-01 00:00:00,129,PM10
+DL006,"Burari Crossing, Delhi - IMD",Delhi,2019-12-13 14:00:00,302,PM2.5
+DL007,"CRRI Mathura Road, Delhi - IMD",Delhi,2020-07-01 00:00:00,97,PM10
+DL008,"DTU, Delhi - CPCB",Delhi,2020-07-01 00:00:00,144,O3
+DL009,"Dr. Karni Singh Shooting Range, Delhi - DPCC",Delhi,2020-07-01 00:00:00,104,O3
+DL010,"Dwarka-Sector 8, Delhi - DPCC",Delhi,2020-07-01 00:00:00,106,PM10

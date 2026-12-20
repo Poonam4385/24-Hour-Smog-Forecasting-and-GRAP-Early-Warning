@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "6b48992c03294d34a816",
+  "position": {
+    "x": 12,
+    "y": 130,
+    "z": 9,
+    "height": 105,
+    "width": 228,
+    "tabOrder": 9
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CityDaily"
+                    }
+                  },
+                  "Property": "Observed city AQI"
+                }
+              },
+              "queryRef": "CityDaily.Observed city AQI",
+              "nativeQueryRef": "Observed city AQI"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

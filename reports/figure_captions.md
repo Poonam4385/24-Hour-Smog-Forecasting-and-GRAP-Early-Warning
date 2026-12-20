@@ -1,0 +1,15 @@
+# Figure guide (historical data; interpret alongside the metrics)
+- F1: Hourly median fine particulate pollution by city. Reveals diurnal differences without attributing them to meteorology.
+- F2: Night/day median ratio by region and month. A proxy for potential boundary-layer effects, not direct inversion measurements.
+- F3: Monthly median PM2.5 across cities; seasonal sampling and network changes affect comparisons.
+- F4: Delhi daily AQI calendar at 23:00; gaps indicate insufficient observations.
+- F5: Spearman pollutant correlations describe monotonic co-variation, not causation.
+- F6: Fine-particle ratio distribution across selected cities; low ratios are consistent with coarse dust, high ratios with fine aerosol.
+- F7: PM2.5 before and after historic Diwali dates; not a causal event-effect estimate.
+- F8: Station/month PM2.5 coverage after QC; identifies missing-data intervals.
+- F9: Counts of QC flags by station; flags identify affected measurements, not quantified instrument failure rates.
+- F10: Observed versus predicted PM2.5 on historical holdout; differences highlight forecast error.
+- F11: Median 24-hour forecast residual by target hour; examines timing-dependent bias.
+- F12: Precision-recall trade-off; decision threshold affects false alerts and missed events.
+- F13: Very Poor+ warning reliability by horizon; uses the original recorded definitions.
+- F14: Mean absolute TreeSHAP contributions on log prediction scale; not physical source fractions.

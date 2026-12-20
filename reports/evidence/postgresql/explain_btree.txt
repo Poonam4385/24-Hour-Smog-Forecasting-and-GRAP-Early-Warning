@@ -1,0 +1,11 @@
+Bitmap Heap Scan on hourly_pollutant_telemetry  (cost=5.48..321.94 rows=82 width=64) (actual time=0.091..0.130 rows=49 loops=1)
+  Recheck Cond: ((station_id = 'DL002'::text) AND (measured_at >= '2019-11-01 00:00:00'::timestamp without time zone) AND (measured_at <= '2019-11-03 00:00:00'::timestamp without time zone))
+  Heap Blocks: exact=8
+  Buffers: shared read=12
+  ->  Bitmap Index Scan on hourly_pollutant_telemetry_pkey  (cost=0.00..5.46 rows=82 width=0) (actual time=0.076..0.076 rows=49 loops=1)
+        Index Cond: ((station_id = 'DL002'::text) AND (measured_at >= '2019-11-01 00:00:00'::timestamp without time zone) AND (measured_at <= '2019-11-03 00:00:00'::timestamp without time zone))
+        Buffers: shared read=4
+Planning:
+  Buffers: shared hit=23 read=5
+Planning Time: 0.176 ms
+Execution Time: 0.150 ms

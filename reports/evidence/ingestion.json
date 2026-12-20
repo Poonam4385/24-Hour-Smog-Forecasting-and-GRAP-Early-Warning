@@ -1,0 +1,27 @@
+{
+  "raw_hour_rows": 2589083,
+  "eligible_stations": 20,
+  "eligible_cities": [
+    "Bengaluru",
+    "Chennai",
+    "Delhi",
+    "Gurugram",
+    "Jaipur",
+    "Lucknow",
+    "Patna"
+  ],
+  "missing_cohort_cities": [
+    "Ahmedabad",
+    "Kolkata",
+    "Mumbai"
+  ],
+  "duplicate_cohort_rows": 0,
+  "training_end_exclusive": "2019-09-29 00:00:00",
+  "holdout_start": "2019-10-01 00:00:00",
+  "holdout_end_exclusive": "2020-03-01 00:00:00",
+  "station_day.csv_rows": 108035,
+  "city_day.csv_rows": 29531,
+  "stations.csv_rows": 230,
+  "source_reconciliation_n": 24408,
+  "source_reconciliation_mae": 24.432604064241232
+}

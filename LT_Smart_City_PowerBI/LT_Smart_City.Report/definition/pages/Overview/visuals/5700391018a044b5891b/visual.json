@@ -1,0 +1,113 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "5700391018a044b5891b",
+  "position": {
+    "x": 712,
+    "y": 245,
+    "z": 16,
+    "height": 298,
+    "width": 714,
+    "tabOrder": 16
+  },
+  "visual": {
+    "visualType": "map",
+    "query": {
+      "queryState": {
+        "Location": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CityDaily"
+                    }
+                  },
+                  "Property": "City"
+                }
+              },
+              "queryRef": "CityDaily.City",
+              "nativeQueryRef": "City"
+            }
+          ]
+        },
+        "Latitude": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CityDaily"
+                    }
+                  },
+                  "Property": "City latitude"
+                }
+              },
+              "queryRef": "CityDaily.City latitude",
+              "nativeQueryRef": "City latitude"
+            }
+          ]
+        },
+        "Longitude": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CityDaily"
+                    }
+                  },
+                  "Property": "City longitude"
+                }
+              },
+              "queryRef": "CityDaily.City longitude",
+              "nativeQueryRef": "City longitude"
+            }
+          ]
+        },
+        "Size": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CityDaily"
+                    }
+                  },
+                  "Property": "Observed city AQI"
+                }
+              },
+              "queryRef": "CityDaily.Observed city AQI",
+              "nativeQueryRef": "Observed city AQI"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'City AQI map (city-centre positions)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

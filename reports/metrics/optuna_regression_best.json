@@ -1,0 +1,11 @@
+{
+  "validation_only": true,
+  "train_n": 40000,
+  "validation_n": 30000,
+  "best_value": 20.873696284939978,
+  "best_params": {
+    "n_estimators": 140,
+    "num_leaves": 22,
+    "learning_rate": 0.03856175093679041
+  }
+}

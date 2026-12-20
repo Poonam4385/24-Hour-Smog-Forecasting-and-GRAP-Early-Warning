@@ -1,0 +1,91 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "b0ec224de8884643863b",
+  "position": {
+    "x": 12,
+    "y": 130,
+    "z": 21,
+    "height": 355,
+    "width": 700,
+    "tabOrder": 21
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CityDaily"
+                    }
+                  },
+                  "Property": "ReportDate"
+                }
+              },
+              "queryRef": "CityDaily.ReportDate",
+              "nativeQueryRef": "ReportDate"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CityDaily"
+                    }
+                  },
+                  "Property": "Daily observed AQI"
+                }
+              },
+              "queryRef": "CityDaily.Daily observed AQI",
+              "nativeQueryRef": "Daily observed AQI"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CityDaily"
+                    }
+                  },
+                  "Property": "Daily forecast AQI proxy"
+                }
+              },
+              "queryRef": "CityDaily.Daily forecast AQI proxy",
+              "nativeQueryRef": "Daily forecast AQI proxy"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Observed AQI vs next-day PM2.5-based forecast proxy'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

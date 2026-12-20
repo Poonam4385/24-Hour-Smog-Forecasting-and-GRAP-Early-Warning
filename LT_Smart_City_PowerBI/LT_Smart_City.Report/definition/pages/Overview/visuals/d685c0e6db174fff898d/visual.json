@@ -1,0 +1,60 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "d685c0e6db174fff898d",
+  "position": {
+    "x": 1265,
+    "y": 12,
+    "z": 8,
+    "height": 110,
+    "width": 165,
+    "tabOrder": 8
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "StageIV"
+                    }
+                  },
+                  "Property": "Trigger"
+                }
+              },
+              "queryRef": "StageIV.Trigger",
+              "nativeQueryRef": "Trigger",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Trigger'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

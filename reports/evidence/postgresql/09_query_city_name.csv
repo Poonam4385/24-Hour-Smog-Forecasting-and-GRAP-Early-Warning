@@ -1,0 +1,15 @@
+city_name,season,n,rmse,mae,r2
+Bengaluru,Post-monsoon,2662,21.6,12.7,0.329
+Bengaluru,Winter,4098,19.3,13.3,0.176
+Chennai,Post-monsoon,1340,33.0,22.9,0.282
+Chennai,Winter,2075,20.1,14.9,0.028
+Delhi,Post-monsoon,15130,100.7,61.4,0.433
+Delhi,Winter,21506,68.0,47.6,0.453
+Gurugram,Post-monsoon,1399,70.5,43.9,0.392
+Gurugram,Winter,2068,51.5,35.5,0.395
+Jaipur,Post-monsoon,1342,39.6,26.9,0.131
+Jaipur,Winter,1915,26.7,19.2,0.304
+Lucknow,Post-monsoon,4174,68.3,44.8,0.469
+Lucknow,Winter,6326,73.9,51.6,0.332
+Patna,Post-monsoon,1287,59.0,43.3,0.536
+Patna,Winter,1949,74.8,53.0,0.353

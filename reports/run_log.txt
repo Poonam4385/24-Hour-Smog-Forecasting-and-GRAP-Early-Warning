@@ -1,0 +1,25 @@
+2026-12-20 17:40:43,212 Downloading original CC0 CPCB Kaggle dataset; internet required.
+2026-12-20 17:40:45,043 stations.csv: 0.0 MB
+2026-12-20 17:40:45,043 station_hour.csv: 219.7 MB
+2026-12-20 17:40:45,044 station_day.csv: 8.6 MB
+2026-12-20 17:40:45,044 city_day.csv: 2.6 MB
+2026-12-20 17:40:52,202 Cities without eligible stations: ['Ahmedabad', 'Kolkata', 'Mumbai']. No undocumented substitutions.
+2026-12-20 17:40:52,596 Preparing Bengaluru (96384 source hours)
+2026-12-20 17:40:52,895 QC flags set: {'negative': 0, 'hard_limit': 0, 'flatline': 789, 'isolated_spike': 689, 'pm_inconsistent': 0}
+2026-12-20 17:40:56,346 Preparing Chennai (48192 source hours)
+2026-12-20 17:40:56,473 QC flags set: {'negative': 0, 'hard_limit': 0, 'flatline': 57, 'isolated_spike': 733, 'pm_inconsistent': 0}
+2026-12-20 17:40:57,876 Preparing Delhi (362173 source hours)
+2026-12-20 17:40:58,769 QC flags set: {'negative': 0, 'hard_limit': 0, 'flatline': 1681, 'isolated_spike': 644, 'pm_inconsistent': 1954}
+2026-12-20 17:41:10,723 Preparing Gurugram (40258 source hours)
+2026-12-20 17:41:10,841 QC flags set: {'negative': 0, 'hard_limit': 0, 'flatline': 143, 'isolated_spike': 269, 'pm_inconsistent': 0}
+2026-12-20 17:41:12,144 Preparing Jaipur (26705 source hours)
+2026-12-20 17:41:12,222 QC flags set: {'negative': 0, 'hard_limit': 0, 'flatline': 201, 'isolated_spike': 66, 'pm_inconsistent': 282}
+2026-12-20 17:41:13,122 Preparing Lucknow (120583 source hours)
+2026-12-20 17:41:13,386 QC flags set: {'negative': 0, 'hard_limit': 0, 'flatline': 247, 'isolated_spike': 446, 'pm_inconsistent': 0}
+2026-12-20 17:41:16,698 Preparing Patna (44554 source hours)
+2026-12-20 17:41:16,808 QC flags set: {'negative': 0, 'hard_limit': 0, 'flatline': 5, 'isolated_spike': 131, 'pm_inconsistent': 0}
+2026-12-20 17:41:19,702 Training horizon 6 h
+2026-12-20 17:41:59,700 Training horizon 12 h
+2026-12-20 17:42:38,407 Training horizon 24 h
+2026-12-20 17:43:31,565 Generated dashboard, metrics, figures, technical results and CSV exports.
+2026-12-20 17:43:31,606 FINISHED. Dashboard: D:\Poonam Docs\Internmo\L&T Smart City\LT_Smart_City_Submission\Poonam_Urban_Smog_Quick_Run\dashboard\ICCC_Monitor.html

@@ -1,0 +1,21 @@
+Supplemental confidence intervals, severe lead time and SHAP family evidence generated.
+[I 2026-12-20 18:59:37,674] A new study created in memory with name: no-name-ff35505c-020f-4635-a709-ac4b1c98da5f
+[I 2026-12-20 18:59:39,171] Trial 0 finished with value: 21.183507511589088 and parameters: {'n_estimators': 117, 'num_leaves': 61, 'learning_rate': 0.09744578609310868}. Best is trial 0 with value: 21.183507511589088.
+[I 2026-12-20 18:59:40,246] Trial 1 finished with value: 20.873696260673047 and parameters: {'n_estimators': 140, 'num_leaves': 22, 'learning_rate': 0.03856175093679041}. Best is trial 1 with value: 20.873696260673047.
+[I 2026-12-20 18:59:41,374] Trial 2 finished with value: 20.992427858833388 and parameters: {'n_estimators': 85, 'num_leaves': 57, 'learning_rate': 0.07893736353172352}. Best is trial 1 with value: 20.873696260673047.
+[I 2026-12-20 18:59:42,206] Trial 3 finished with value: 21.00239216910348 and parameters: {'n_estimators': 151, 'num_leaves': 16, 'learning_rate': 0.14290885785088342}. Best is trial 1 with value: 20.873696260673047.
+[I 2026-12-20 18:59:43,508] Trial 4 finished with value: 20.891928191835852 and parameters: {'n_estimators': 164, 'num_leaves': 25, 'learning_rate': 0.040198648566549054}. Best is trial 1 with value: 20.873696260673047.
+[I 2026-12-20 18:59:44,377] Trial 5 finished with value: 20.90615578305532 and parameters: {'n_estimators': 98, 'num_leaves': 29, 'learning_rate': 0.06980881404584885}. Best is trial 1 with value: 20.873696260673047.
+[I 2026-12-20 18:59:45,360] Trial 6 finished with value: 21.020044050513448 and parameters: {'n_estimators': 123, 'num_leaves': 29, 'learning_rate': 0.0803134117264377}. Best is trial 1 with value: 20.873696260673047.
+[I 2026-12-20 18:59:46,245] Trial 7 finished with value: 20.896291574705348 and parameters: {'n_estimators': 94, 'num_leaves': 29, 'learning_rate': 0.054099991131703}. Best is trial 1 with value: 20.873696260673047.
+Optuna validation only regression 20.873696260673047
+[I 2026-12-20 18:59:48,206] A new study created in memory with name: no-name-07a3e1f7-c82d-49c4-82f9-921fc3b75f6c
+[I 2026-12-20 18:59:49,873] Trial 0 finished with value: 0.040089343005795315 and parameters: {'n_estimators': 117, 'num_leaves': 61, 'learning_rate': 0.09744578609310868}. Best is trial 0 with value: 0.040089343005795315.
+[I 2026-12-20 18:59:51,102] Trial 1 finished with value: 0.04785058460993382 and parameters: {'n_estimators': 140, 'num_leaves': 22, 'learning_rate': 0.03856175093679041}. Best is trial 1 with value: 0.04785058460993382.
+[I 2026-12-20 18:59:52,205] Trial 2 finished with value: 0.03358041468544082 and parameters: {'n_estimators': 85, 'num_leaves': 57, 'learning_rate': 0.07893736353172352}. Best is trial 1 with value: 0.04785058460993382.
+[I 2026-12-20 18:59:53,046] Trial 3 finished with value: 0.0322265504029149 and parameters: {'n_estimators': 151, 'num_leaves': 16, 'learning_rate': 0.14290885785088342}. Best is trial 1 with value: 0.04785058460993382.
+[I 2026-12-20 18:59:54,246] Trial 4 finished with value: 0.04272658747545913 and parameters: {'n_estimators': 164, 'num_leaves': 25, 'learning_rate': 0.040198648566549054}. Best is trial 1 with value: 0.04785058460993382.
+[I 2026-12-20 18:59:55,162] Trial 5 finished with value: 0.05064974523928199 and parameters: {'n_estimators': 98, 'num_leaves': 29, 'learning_rate': 0.06980881404584885}. Best is trial 5 with value: 0.05064974523928199.
+[I 2026-12-20 18:59:56,220] Trial 6 finished with value: 0.03892274571318336 and parameters: {'n_estimators': 123, 'num_leaves': 29, 'learning_rate': 0.0803134117264377}. Best is trial 5 with value: 0.05064974523928199.
+[I 2026-12-20 18:59:57,130] Trial 7 finished with value: 0.04671060438502689 and parameters: {'n_estimators': 94, 'num_leaves': 29, 'learning_rate': 0.054099991131703}. Best is trial 5 with value: 0.05064974523928199.
+Optuna validation only severe 0.05064974523928199

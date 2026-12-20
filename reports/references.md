@@ -1,0 +1,6 @@
+- CPCB data compiled by Rohan Rao: https://www.kaggle.com/datasets/rohanrao/air-quality-data-in-india (CC0, dataset source).
+- CPCB National AQI, CUPS/82/2014-15 (reference in supplied PRD).
+- CPCB NAAQS, 18 November 2009 (reference in supplied PRD).
+- CAQM current September 2026 GRAP schedule: https://caqm.nic.in/FileUploadDomain/WebsiteDocument/GRAP/GRAP%20Schedule/01fcdebf-83e1-4cfe-bc0c-d0b1470a4d4e.pdf
+- PIB summary of 29 September 2026 revision: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2316597 . The 2026 revision moves certain actions from Stage II to Stage I; PRD action summaries are historical example text, not current regulatory instructions.
+- Supplied L&T Smart World & Communication capstone PRD. Adapted sample code and SQL with attribution; outputs must come from actual execution.

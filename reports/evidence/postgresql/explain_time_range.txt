@@ -1,0 +1,14 @@
+Aggregate  (cost=29853.87..29853.88 rows=1 width=8) (actual time=485.033..485.034 rows=1 loops=1)
+  Buffers: shared hit=22 read=29435 written=1
+  ->  Bitmap Heap Scan on hourly_pollutant_telemetry  (cost=13.27..29841.85 rows=4807 width=0) (actual time=5.522..484.763 rows=4851 loops=1)
+        Recheck Cond: ((measured_at >= '2019-11-01 00:00:00'::timestamp without time zone) AND (measured_at <= '2019-11-03 00:00:00'::timestamp without time zone))
+        Rows Removed by Index Recheck: 2581447
+        Heap Blocks: lossy=29452
+        Buffers: shared hit=22 read=29435 written=1
+        ->  Bitmap Index Scan on brin_telemetry_time  (cost=0.00..12.07 rows=24539 width=0) (actual time=0.571..0.571 rows=294520 loops=1)
+              Index Cond: ((measured_at >= '2019-11-01 00:00:00'::timestamp without time zone) AND (measured_at <= '2019-11-03 00:00:00'::timestamp without time zone))
+              Buffers: shared hit=2 read=3
+Planning:
+  Buffers: shared hit=1
+Planning Time: 0.083 ms
+Execution Time: 485.060 ms

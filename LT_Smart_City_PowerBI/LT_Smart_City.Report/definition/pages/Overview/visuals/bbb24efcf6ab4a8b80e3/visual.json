@@ -1,0 +1,143 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "bbb24efcf6ab4a8b80e3",
+  "position": {
+    "x": 12,
+    "y": 553,
+    "z": 17,
+    "height": 333,
+    "width": 1414,
+    "tabOrder": 17
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CityDaily"
+                    }
+                  },
+                  "Property": "City"
+                }
+              },
+              "queryRef": "CityDaily.City",
+              "nativeQueryRef": "City"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CityDaily"
+                    }
+                  },
+                  "Property": "Observed city AQI"
+                }
+              },
+              "queryRef": "CityDaily.Observed city AQI",
+              "nativeQueryRef": "Observed city AQI"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CityDaily"
+                    }
+                  },
+                  "Property": "Forecast AQI proxy"
+                }
+              },
+              "queryRef": "CityDaily.Forecast AQI proxy",
+              "nativeQueryRef": "Forecast AQI proxy"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CityDaily"
+                    }
+                  },
+                  "Property": "Reporting stations"
+                }
+              },
+              "queryRef": "CityDaily.Reporting stations",
+              "nativeQueryRef": "Reporting stations"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CityDaily"
+                    }
+                  },
+                  "Property": "Predicted severe hotspots"
+                }
+              },
+              "queryRef": "CityDaily.Predicted severe hotspots",
+              "nativeQueryRef": "Predicted severe hotspots"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CityDaily"
+                    }
+                  },
+                  "Property": "Sensor uptime percent"
+                }
+              },
+              "queryRef": "CityDaily.Sensor uptime percent",
+              "nativeQueryRef": "Sensor uptime percent"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CityDaily"
+                    }
+                  },
+                  "Property": "GRAP simulator"
+                }
+              },
+              "queryRef": "CityDaily.GRAP simulator",
+              "nativeQueryRef": "GRAP simulator"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'City command summary'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
